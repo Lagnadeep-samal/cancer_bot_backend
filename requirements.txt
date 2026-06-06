@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-groq
+langgraph
+faiss-cpu
+sentence-transformers
+huggingface-hub
+duckduckgo-search
+rank-bm25
+pypdf
+python-dotenv
+fastapi
+uvicorn

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CancerBot AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- MOBILE MENU -->
+
+    <button class="mobile-menu-btn"
+            onclick="toggleSidebar()">
+
+        ☰
+
+    </button>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar"
+             id="sidebar">
+
+            <!-- LOGO -->
+
+            <div class="logo">
+
+                <h1>🧬 CancerBot</h1>
+
+                <p>
+                    Intelligent Oncology Assistant
+                </p>
+
+            </div>
+
+            <!-- SEARCH -->
+
+            <div class="sidebar-search">
+
+    <input
+        type="text"
+        id="sidebar-search-input"
+        placeholder="Search oncology topics..."
+        onkeypress="handleSidebarSearch(event)"
+    >
+
+    <button
+        class="search-btn"
+        onclick="searchFromSidebar()">
+
+        🔍
+
+    </button>
+
+</div>
+
+            <!-- BUTTONS -->
+
+            <div class="sidebar-buttons">
+
+                <button class="sidebar-btn"
+                        onclick="openTab('symptoms')">
+
+                    🩺 Symptoms Checker
+
+                </button>
+
+                <button class="sidebar-btn"
+                        onclick="openTab('cancers')">
+
+                    🧬 Cancer Types
+
+                </button>
+
+                <button class="sidebar-btn"
+                        onclick="openTab('treatments')">
+
+                    💊 Treatments
+
+                </button>
+
+                <button class="sidebar-btn"
+                        onclick="openTab('research')">
+
+                    🧪 Latest Research
+
+                </button>
+
+                <button class="sidebar-btn emergency"
+                        onclick="openTab('emergency')">
+
+                    ⚠ Emergency Warning
+
+                </button>
+
+                <button class="sidebar-btn"
+                        onclick="openTab('features')">
+
+                    🤖 AI Features
+
+                </button>
+
+                <button class="sidebar-btn disclaimer"
+                        onclick="openTab('disclaimer')">
+
+                    📌 Medical Disclaimer
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MAIN -->
+
+        <div class="chat-container">
+
+            <!-- TOPBAR -->
+
+            <div class="topbar">
+
+                <h2 id="page-title">
+                    Oncology AI Assistant
+                </h2>
+
+                <div class="status">
+                    ● Online
+                </div>
+
+            </div>
+
+            <!-- CONTENT -->
+
+            <div class="content-area"
+                 id="content-area">
+
+                <!-- HOME -->
+
+                <div class="welcome-card">
+
+                    <h1>
+                        Welcome to CancerBot
+                    </h1>
+
+                    <p>
+
+                        Advanced Adaptive Agentic RAG
+                        Oncology Assistant powered by:
+                        <br><br>
+
+                        • Hybrid Retrieval<br>
+                        • Adaptive RAG<br>
+                        • Corrective RAG<br>
+                        • LangGraph Agents<br>
+                        • FAISS Vector Database<br>
+                        • Medical Guardrails<br>
+                        • Conversational Memory
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CHAT INPUT -->
+
+            <div class="input-container">
+
+                <textarea id="question"
+                          placeholder="Ask oncology question..."></textarea>
+
+                <button onclick="sendMessage()">
+
+                    Send
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MARKDOWN -->
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- APP -->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
